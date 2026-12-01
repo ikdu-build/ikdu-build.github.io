@@ -21,7 +21,7 @@
                  facts:{ Location:"Mountain View, New Cairo", Type:"Residential · Villa", Scope:"Design + build", Year:"2026" },
                  intro:"A raw concrete shell turned into a warm, calm home, designed and built by us. Open-book Italian marble runs across the floors, and the staircase has marble treads, a full-height timber slat screen and hidden step lighting.",
                  ba:[["20230917_135241.jpg","DSC09375.jpg"]],
-                 detail:[["DSC09518.jpg","DSC09527.jpg","Hidden door · flush with the timber slat wall"],
+                 detail:[["DSC09527.jpg","DSC09518.jpg","Hidden door · flush with the timber slat wall"],
                          ["DSC09530-HDR-2.jpg","DSC09538-HDR-1.jpg","Hidden bathroom storage · behind the mirror"]],
                  // gallery in this exact order (Amr, 2026-09-28): tall photos pair up two by two
                  gallery:["DSC09599.jpg", "DSC09722.jpg", "DSC09712.jpg", "DSC09737.jpg", "DSC09755-1.jpg", "DSC09717.jpg", "DSC09617.jpg"] },
@@ -73,7 +73,7 @@
                      intro:"فصل في الحديقة لمساحة فنية للأطفال: ممشى دائري مصبوب في الموقع، ونجيلة، وسور خشبي، وأثاث مصمّم خصيصًا للأطفال." }
   };
   // Detail-slider captions in Arabic, by the first ("closed") photo
-  const DETAIL_AR = { "DSC09938.jpg": "طاولة دوّارة · تختفي داخل كاونتر التيرازو", "DSC09530-HDR-2.jpg": "تخزين مخفي في الحمّام · خلف المرآة", "DSC09518.jpg": "باب مخفي · على مستوى جدار الشرائح الخشبية" };
+  const DETAIL_AR = { "DSC09938.jpg": "طاولة دوّارة · تختفي داخل كاونتر التيرازو", "DSC09530-HDR-2.jpg": "تخزين مخفي في الحمّام · خلف المرآة", "DSC09527.jpg": "باب مخفي · على مستوى جدار الشرائح الخشبية" };
   const U = window.IKDU_AR
     ? { ba:"قبل / بعد", drag:"اسحب الخط للمقارنة.", story:"من موقع خالٍ إلى مكان مكتمل.", steps:["قبل", "أثناء التنفيذ", "بعد"],
         before:"قبل", after:"بعد", detail:"تفاصيل", dragMove:"اسحب الخط لترى كيف يعمل.", concept:"تصميم ثلاثي الأبعاد", conceptLink:"شاهد التصميم الثلاثي الأبعاد بجانب المكان بعد التنفيذ ←", ccTitle:"من التصميم إلى التنفيذ", ccText:"التصميم الثلاثي الأبعاد لهذا المشروع بجانب المكان بعد التنفيذ.", ccBtn:"شاهدها جميعًا ←", delivered:"تم التنفيذ", by:" من إكدو", knob:"اسحب", slider:"مقارنة قبل وبعد",
