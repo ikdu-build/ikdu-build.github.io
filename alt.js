@@ -96,6 +96,36 @@ window.IKDU_ALT = {
   "connect/sodic-roof-1037.jpg": "Pergola battens seen from below, Sodic rooftop",
   "connect/sodic-roof-1038.jpg": "White pergola frame and timber battens against the sky, Sodic rooftop",
   "connect/sodic-roof-1039.jpg": "White pergola frame with timber battens, Sodic rooftop"
+,
+
+  "l-villa-2/DSC05012--1.jpg": "L-Villa II rear façade: stone columns, balconies and garden doors onto the terrace",
+
+  "l-villa-2/DSC05157--1.jpg": "L-Villa II front door: solid timber door between stone columns",
+
+  "l-villa-2/DSC05267--1.jpg": "L-Villa II front door open from inside, marble floor and the garden beyond",
+
+  "l-villa-2/DSC04906.jpg": "L-Villa II entrance hall: marble floor, glass stair and the timber front door",
+
+  "l-villa-2/DSC04921.jpg": "L-Villa II marble stair with a glass balustrade and lit steps",
+
+  "l-villa-2/DSC04637.jpg": "L-Villa II upper hall: cove-lit ceiling, timber doors and the glass stair",
+
+  "l-villa-2/DSC04766.jpg": "L-Villa II living room opening onto the kitchen: wood floor, stone counter and cove-lit ceiling",
+  "l-villa-2/DSC04746.jpg": "L-Villa II living room: wood floor, cove-lit ceiling and doors to the balcony",
+
+  "l-villa-2/DSC04971.jpg": "L-Villa II reception: patterned oak parquet looking through to the front door",
+
+  "l-villa-2/DSC05239--1.jpg": "Close-up of the L-Villa II oak parquet pattern",
+
+  "l-villa-2/DSC04696.jpg": "L-Villa II bathroom: dark stone walls, floating vanity and cove lighting",
+
+  "l-villa-2/DSC05184--1.jpg": "L-Villa II roof terrace with a stone balustrade over Legenda",
+
+  "l-villa/DSC05117--1.jpg": "L-Villa street front: stone gate piers, iron gate and the entrance beyond",
+
+  "l-villa/DSC05037--1.jpg": "L-Villa dining room: timber shelving divider, dining table and garden doors",
+
+  "l-villa/DSC05057--1.jpg": "L-Villa garden terrace: stone steps, a palm and outdoor seating"
 };
 // On Arabic pages (lang="ar") the Arabic text in alt-ar.js is used; English is never shown there.
 window.ikduAlt = (key, fallback) => (document.documentElement.lang === "ar" ? (window.IKDU_ALT_AR || {})[key] : window.IKDU_ALT[key]) || fallback || "";

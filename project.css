@@ -111,6 +111,40 @@
   @media (max-width:760px) { .detail-row.two { grid-template-columns:1fr; gap:0; } }
   .ba-cap { text-align:center; font-size:12px; letter-spacing:.25em; text-transform:uppercase; margin:-10px 0 32px; opacity:.8; }
 
+  /* Film (2026-11-12): short muted loops above the gallery (project.js, P.film). Heading above like Before / after (.ba-wrap),
+     then the film(s) in a centred row, never taller than the screen (2026-11-13: the heading used to sit on one side, which left
+     a big empty space). Phones: the film at full width. --fr = the film's shape (width / height). */
+  .film-row { display:flex; justify-content:center; gap:16px; }
+  .film-frame { position:relative; height:min(var(--fit), 760px); aspect-ratio:var(--fr, 9/16); background:#000; overflow:hidden; }
+  .film-frame video { display:block; width:100%; height:100%; object-fit:cover; cursor:pointer; }
+  .film-btn { position:absolute; inset-inline-start:16px; bottom:16px; height:36px; padding:0 14px; border:0; border-radius:999px; background:#fff; color:var(--ink);
+              font-family:inherit; font-size:11px; letter-spacing:.2em; cursor:pointer; box-shadow:0 2px 12px rgba(0,0,0,.25); }   /* same white pill as the DRAG handle */
+  .film-btn:lang(ar) { font-size:14px; }
+  .film-btn:focus-visible { outline:3px solid var(--brick); outline-offset:3px; }
+  @media (max-width:760px) {
+    .film-row { flex-direction:column; gap:10px; }
+    .film-frame { height:auto; width:100%; }
+    /* two films: a swipe row with the second one peeking in, instead of two tall videos stacked (same idea as .duo.swipe) */
+    .film-row.two { flex-direction:row; justify-content:flex-start; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; margin:0 -16px; padding:0 16px; scroll-padding:0 16px; }
+    .film-row.two::-webkit-scrollbar { display:none; }
+    .film-row.two .film-frame { flex:0 0 82%; width:auto; scroll-snap-align:start; }
+  }
+
+  /* 3D design next to the finished space, inside the project page (2026-11-13; replaces the small card under the intro).
+     Same layout as the Concept -> Reality page: both pictures end at the same height, their widths follow their shapes
+     (flex-grow = width / height, --sum = both added, set by project.js). Phones: one above the other. */
+  .crp-row { display:flex; gap:12px; align-items:flex-start; max-width:calc(var(--fit) * var(--sum, 3) + 12px); margin:0 auto 24px; }
+  .crp-item { position:relative; flex:1 1 0; min-width:0; background:var(--beige); }
+  .crp-item img { display:block; width:100%; height:auto; }
+  .crp .crp-more { margin:8px 0 0; opacity:1; font-size:12px; letter-spacing:.2em; text-transform:uppercase; }   /* .crp: wins over ".ba-wrap > p" */
+  .crp-more a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--camel); padding-bottom:3px; }
+  .crp-more a:hover { color:var(--brown); }
+  [dir="rtl"] .crp .crp-more { letter-spacing:0; font-size:15px; }
+  @media (max-width:760px) {
+    .crp-row { flex-direction:column; gap:8px; max-width:none; }
+    .crp-item { flex:none; width:100%; }
+  }
+
   /* "3D concept" label on any render shown on a project page; link to the Concept -> Reality page (2026-09-29) */
   .gallery figure { position:relative; }
   .chip3d { position:absolute; top:12px; left:12px; background:var(--cream); color:#000; font-size:11px; letter-spacing:.15em; text-transform:uppercase; padding:6px 10px; line-height:1; }

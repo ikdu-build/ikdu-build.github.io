@@ -5,6 +5,8 @@
                  facts:{ Location:"Arkan, Sheikh Zayed", Type:"Commercial · Nail spa", Scope:"Full fit-out + furniture", Year:"2025" },
                  credit:"Original design by Sarah Awad. Built by IKDU for Saqala Studio.",   // Amr, 2026-10-25 (Sarah Awad asked to be credited under her name; final wording agreed by Amr and his cousin 2026-10-27; Saqala Studio is plain text for now (link to saqalastudio.com removed 2026-11-03, see README to restore))
                  intro:"From bare concrete to the furniture, made to measure: terracotta walls and arched niches throughout.",
+                 // film (2026-11-12): muted loop made from Amr's reel (assets/video/, see README); ratio = width / height
+                 film:[{ file:"polysh-build-720", ratio:"9/16", tag:"build" }, { file:"polysh-reel-720", ratio:"9/16", tag:"done" }],   // build = tools/make_polysh_build_reel.py (Amr's site clips, 2026-11-13)
                  // gallery in this exact order (Amr, 2026-09-28): lounge, [massage room alcove | vault | vault in the mirror] full width (storefront is now the "after" of the shopfront sequence) (IMG_1862 removed)
                  gallery:["DSC02645.jpg", "DSC02619.jpg", "DSC02600.jpg", ["20260510_215911-alcove.jpg", "20260510_215836.jpg", "20260510_215941.jpg"]] },
     "s-roof":  { name:"S-Roof", sub:"Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed",
@@ -23,20 +25,22 @@
                          ["DSC09530-HDR-2.jpg","DSC09538-HDR-1.jpg","Hidden bathroom storage · behind the mirror"]],
                  // gallery in this exact order (Amr, 2026-09-28): tall photos pair up two by two
                  gallery:["DSC09599.jpg", "DSC09722.jpg", "DSC09712.jpg", "DSC09737.jpg", "DSC09755-1.jpg", "DSC09717.jpg", "DSC09617.jpg"] },
-    "l-villa":    { name:"L-Villa", sub:"Villa · Design + build · Legenda, Sheikh Zayed",
+    "l-villa":    { name:"L-Villa", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC05117--1.jpg",   // street front, lamp post kept (Amr 2026-11-28)
+                
                  facts:{ Location:"Legenda, Sheikh Zayed", Type:"Residential · Villa", Scope:"Design + build, inside + out", Year:"2023" },
-                 intro:"A family villa in Legenda, finished inside and out: herringbone parquet, a classic timber kitchen, a walk-in dressing room, stone bathrooms and a new stone entrance.",
+                 intro:"A villa in Legenda, finished inside and out: herringbone parquet, a classic timber kitchen, a walk-in dressing room, stone bathrooms and a new stone entrance.",
                  ba:[["20230329_110331.jpg","DSC01968.jpg"]],
                  // fixed order (Amr, 2026-10-01): the gallery ends on the garden terrace with the palm tree, after the bathrooms
-                 gallery:["DSC01954.jpg", "DSC02012.jpg", "DSC01964.jpg", "DSC01980.jpg", "DSC01988.jpg", "DSC01948.jpg", "DSC01972.jpg", "DSC02021.jpg"] },
+                 gallery:["DSC01954.jpg", "DSC02012.jpg", "DSC05037--1.jpg", "DSC01964.jpg", "DSC01988.jpg", "DSC01948.jpg", "DSC01972.jpg", "DSC05057--1.jpg"] },   // 2026-11-26: pro shoot adds street front, dining, terrace (DSC05057 in place of DSC02021, Amr confirmed 2026-11-30); DSC01980 out (rumpled throw)
     // L-Villa II (Amr, 2026-09-29): L-Villa's mirror twin next door; its own page with the 4 real photos from the pro shoot. More after its full shoot.
-    "l-villa-2":  { name:"L-Villa II", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC02035.jpg",
+    "l-villa-2":  { name:"L-Villa II", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC05012--1.jpg",   // pro shoot 2026-11-25 (Amr 26 Nov: the 4 old photos replaced)
                  facts:{ Location:"Legenda, Sheikh Zayed", Type:"Residential · Villa", Scope:"Design + build, inside + out", Year:"2024" },
                  intro:"The mirror twin of L-Villa, right next door in Legenda, finished inside and out to the same standard.",
-                 gallery:["DSC02036.jpg", "DSC01939.jpg", "DSC02032.jpg"] },
+                 gallery:[["DSC05157--1.jpg", "DSC05267--1.jpg"], "DSC04906.jpg", ["DSC04921.jpg", "DSC04637.jpg"], "DSC04766.jpg", ["DSC04971.jpg", "DSC05239--1.jpg"], "DSC05184--1.jpg"] },   // DSC04696 bathroom off for now (Amr 2026-11-30), back when the photographer sends the fixed version;   // door outside + in, hall, glass stair + upper hall, living, parquet room + close-up, bathroom, roof (2026-11-26; living room = DSC04766, which also shows the kitchen (Amr 2026-11-28), in place of DSC04746)
     "sane":    { name:"Sane", sub:"Kids' art space · Masyaf & Almaza, North Coast", cover:"8379CE78-E7CE-4747-A89E-ADBB7ABB8C41_1_201_a.jpg",
                  facts:{ Location:"Masyaf & Almaza, North Coast", Type:"Education · Kids' space", Scope:"Landscape · Interiors · Furniture", Year:"2025" },
                  intro:"A garden classroom for a kids' art space: a circular path poured on site, turf, timber fencing and custom children's furniture.",
+                 film:[{ file:"sane-build-720", ratio:"9/16", tag:"build" }, { file:"sane-done-720", ratio:"9/16", tag:"done" }],   // tools/make_sane_reels.py (Amr's site clips, 2026-11-13)
                  ba:[["20250712_013724.jpg","20250712_200146.jpg","C361BE98-8ECD-4E9E-B90A-B857DB3771C2_1_201_a.jpg"]],
                  // gallery in this exact order (Amr, 2026-09-28): [new-4 tall | new-5 wide] side by side at the end
                  gallery:["20250823-DSC04416-Edit.jpg", "new-2.jpg", "new.jpg", ["new-4.jpg", "new-5.jpg"]] }
@@ -60,7 +64,7 @@
                      intro:"هيكل خرساني تحوّل إلى بيت دافئ وهادئ، من تصميمنا وتنفيذنا: أرضيات من الرخام الإيطالي بأسلوب أوبن بوك، ودرج بدرجات رخامية، وساتر من الشرائح الخشبية بطول الطابق، وإضاءة مخفية في الدرج." },
     "l-villa": { name:"L-Villa", sub:"فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد",
                      facts:{ "المكان":"ليجندا، الشيخ زايد", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ، من الداخل والخارج", "السنة":"2023" },
-                     intro:"فيلا عائلية في ليجندا، تم تشطيبها من الداخل والخارج: باركيه بنقشة هيرينجبون، ومطبخ خشبي كلاسيكي، وغرفة ملابس، وحمّامات من الحجر، ومدخل حجري جديد." },
+                     intro:"فيلا في ليجندا، تم تشطيبها من الداخل والخارج: باركيه بنقشة هيرينجبون، ومطبخ خشبي كلاسيكي، وغرفة ملابس، وحمّامات من الحجر، ومدخل حجري جديد." },
     "l-villa-2": { name:"L-Villa II", sub:"فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد",
                      facts:{ "المكان":"ليجندا، الشيخ زايد", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ، من الداخل والخارج", "السنة":"2024" },
                      intro:"التوأم المعكوس لـ L-Villa، بجوارها مباشرة في ليجندا، وتم تشطيبها من الداخل والخارج بالمستوى نفسه." },
@@ -71,10 +75,12 @@
   // Detail-slider captions in Arabic, by the first ("closed") photo
   const DETAIL_AR = { "DSC09938.jpg": "طاولة دوّارة · تختفي داخل كاونتر التيرازو", "DSC09530-HDR-2.jpg": "تخزين مخفي في الحمّام · خلف المرآة", "DSC09518.jpg": "باب مخفي · على مستوى جدار الشرائح الخشبية" };
   const U = window.IKDU_AR
-    ? { ba:"قبل / بعد", drag:"اسحب الخط للمقارنة.", story:"من موقع خالٍ إلى مكان مكتمل.", steps:["قبل", "أثناء الشغل", "بعد"],
-        before:"قبل", after:"بعد", detail:"تفاصيل", dragMove:"اسحب الخط لترى كيف يعمل.", concept:"تصميم ثلاثي الأبعاد", conceptLink:"شاهد التصميم الثلاثي الأبعاد بجانب المكان بعد التنفيذ ←", ccTitle:"من التصميم إلى التنفيذ", ccText:"التصميم الثلاثي الأبعاد لهذا المشروع بجانب المكان بعد التنفيذ.", ccBtn:"شاهدها جنبًا إلى جنب ←", delivered:"تم التنفيذ", by:" من إكدو", knob:"اسحب", slider:"مقارنة قبل وبعد" }
+    ? { ba:"قبل / بعد", drag:"اسحب الخط للمقارنة.", story:"من موقع خالٍ إلى مكان مكتمل.", steps:["قبل", "أثناء التنفيذ", "بعد"],
+        before:"قبل", after:"بعد", detail:"تفاصيل", dragMove:"اسحب الخط لترى كيف يعمل.", concept:"تصميم ثلاثي الأبعاد", conceptLink:"شاهد التصميم الثلاثي الأبعاد بجانب المكان بعد التنفيذ ←", ccTitle:"من التصميم إلى التنفيذ", ccText:"التصميم الثلاثي الأبعاد لهذا المشروع بجانب المكان بعد التنفيذ.", ccBtn:"شاهدها جميعًا ←", delivered:"تم التنفيذ", by:" من إكدو", knob:"اسحب", slider:"مقارنة قبل وبعد",
+        film:"بالفيديو", filmText:"جولة قصيرة في المكان بعد التنفيذ.", filmText2:"أثناء التنفيذ، وبعده.", filmTags:{ build:"أثناء التنفيذ", done:"بعد التنفيذ" }, filmAlt:"فيديو قصير للمشروع", play:"تشغيل", pause:"إيقاف" }
     : { ba:"Before / after", drag:"Drag the line to compare.", story:"From bare site to finished space.", steps:["Before", "Building", "After"],
-        altSteps:["Before", "During", "After"], before:"Before", after:"After", detail:"In detail", dragMove:"Drag the line to see it move.", concept:"3D concept", conceptLink:"See the 3D concept next to the finished space →", ccTitle:"From 3D concept to reality", ccText:"See this project's 3D design next to the finished space.", ccBtn:"See them side by side →", delivered:"Delivered", by:" by IKDU", knob:"Drag", slider:"Before and after comparison" };
+        altSteps:["Before", "During", "After"], before:"Before", after:"After", detail:"In detail", dragMove:"Drag the line to see it move.", concept:"3D concept", conceptLink:"See the 3D concept next to the finished space →", ccTitle:"From 3D concept to reality", ccText:"This project's 3D design next to the finished space.", ccBtn:"See all of them →", delivered:"Delivered", by:" by IKDU", knob:"Drag", slider:"Before and after comparison",
+        film:"On film", filmText:"A short walk through the finished space.", filmText2:"The build, and the finished space.", filmTags:{ build:"Building", done:"Finished" }, filmAlt:"Short film of the project", play:"Play", pause:"Pause" };
   U.altSteps ??= U.steps;
   const P = window.IKDU_AR ? { ...PROJECTS[key], ...PROJECTS_AR[key] } : PROJECTS[key];
   const NAME = k => (window.IKDU_AR ? PROJECTS_AR[k] : PROJECTS[k]).name;
@@ -108,7 +114,10 @@
     })));
     const imRatio = im => im.naturalWidth ? im.naturalWidth / im.naturalHeight : (+im.getAttribute("width") / +im.getAttribute("height") || 0);
     const coverEl = document.getElementById("coverImg");   // on a pre-rendered page it already sits inside a <picture>: replace the whole thing
-    (coverEl.closest("picture") || coverEl).outerHTML = pic(cover, { id: "coverImg", eager: true });
+    (coverEl.closest("picture") || coverEl).outerHTML = pic(cover, { id: "coverImg", eager: true, tall: true });   // tall: upright phones get the 2:3 crop (site.js)
+    // which part of a cover to keep when a wide screen crops its top and bottom (default: the middle)
+    const COVER_POS = { "l-villa-2/DSC05012--1.jpg": "50% 92%" };   // keep the terrace the tree stands in (Amr, 2026-11-28)
+    const cpos = COVER_POS[key + "/" + cover]; if (cpos) document.getElementById("coverImg").style.objectPosition = cpos;
     document.getElementById("name").textContent = P.name;
     document.getElementById("sub").textContent = P.sub;
     // Facts not filled in yet (written as "[...]") are left out, so no placeholders show
@@ -117,14 +126,19 @@
     factsEl.style.setProperty("--n", facts.length);
     factsEl.innerHTML = facts.map(([k, v]) => `<div><span class="label">${k}</span><b>${v}</b></div>`).join("");
     document.getElementById("intro").textContent = P.intro;
-    // Concept -> Reality page exists for these projects: link under the intro
-    document.querySelectorAll(".concept-link").forEach(e => e.remove());
-    // (Amr, 2026-09-30: the small text link was missed) a picture card: the project's first concept/delivered pair + a clear button
-    const CR = { "polysh": ["render-p08.jpg", "DSC02600.jpg"], "s-roof": ["render-R3-9.jpg", "DSC09930.jpg"], "l-villa": ["render-k101-crop.jpg", "DSC02001.jpg"] };
-    document.querySelectorAll(".concept-card, .credit").forEach(e => e.remove());
-    if (CR[key]) document.getElementById("intro").insertAdjacentHTML("afterend", `<a class="concept-card" href="transformation.html#${key}">
-        <span class="cc-pair">${CR[key].map((f, n) => `<span class="cc-img">${pic(f, { alt: n ? U.after : U.concept, sizes: "(max-width:760px) 45vw, 240px", w: 0 })}<em>${n ? U.delivered : U.concept}</em></span>`).join("")}</span>
-        <span class="cc-text"><b class="serif">${U.ccTitle}</b><span>${U.ccText}</span><span class="cc-btn">${U.ccBtn}</span></span></a>`);
+    // Concept -> Reality (Amr, 2026-11-13, option A): two of the project's 3D-design / finished-space pairs sit IN the page,
+    // after Before / after, with a quiet link to the full page. The small card under the intro (2026-09-30) was either missed
+    // or took visitors away before they had seen the project. Pairs come from tools/make_transformation.py (PAIRS); for Polysh
+    // the reception and the stations, because the lounge photo is already in its gallery.
+    const CR = { "polysh": [["render-p04.jpg", "DSC02608.jpg"], ["render-p09.jpg", "DSC02634.jpg"]],
+                 "s-roof": [["render-R3-9.jpg", "DSC09930.jpg"], ["render-1_3.jpg", "IMG_1011-soft.jpg"]],
+                 "l-villa": [["render-k101-crop.jpg", "DSC02001.jpg"], ["render-k102-crop.jpg", "DSC02011.jpg"]] };
+    document.querySelectorAll(".concept-link, .concept-card, .credit, .crp").forEach(e => e.remove());   // pre-rendered copies (and the old link / card)
+    if (CR[key]) document.getElementById("ba").insertAdjacentHTML("afterend", `<section class="ba-wrap crp" id="concept"><h2 class="serif">${U.ccTitle}</h2><p>${U.ccText}</p>${
+      CR[key].map(pair => { const rs = pair.map(f => ratio(f) || 1.5);   // each picture's width follows its shape, so both end at the same height
+        return `<div class="crp-row" style="--sum:${(rs[0] + rs[1]).toFixed(3)}">${pair.map((f, n) => { const tag = n ? U.delivered : U.concept;
+          return `<figure class="crp-item" style="flex-grow:${rs[n].toFixed(3)}">${pic(f, { alt: `${tag}: ${alt(f)}`, sizes: "(max-width:760px) 100vw, 600px" })}<span class="chip3d">${tag}</span></figure>`; }).join("")}</div>`; }).join("")
+      }<p class="crp-more"><a href="transformation.html#${key}">${U.ccBtn}</a></p></section>`);
     // credits (Amr, 2026-10-25): who designed / helped, as a small line under the description
     if (P.credit) document.getElementById("intro").insertAdjacentHTML("afterend", `<p class="credit">${P.credit}</p>`);
 
@@ -227,6 +241,32 @@
       }
     });
 
+    // Film (2026-11-12): a short muted loop of the finished project, above the gallery. It downloads only when the visitor
+    // reaches it and plays only while it is on screen. Visitors who ask for less motion get the still picture and a Play button.
+    // Layout (Amr, 2026-11-13: the heading on one side left a big empty space): heading above, the film(s) in a centred row.
+    // P.film may be one film or a list (e.g. a "building" reel next to the "finished" one).
+    document.querySelectorAll(".film").forEach(e => e.remove());   // pre-rendered copy
+    const films = [].concat(P.film || []);
+    if (films.length) {
+      document.getElementById("gallery").insertAdjacentHTML("beforebegin", `<section class="ba-wrap film" id="film"><h2 class="serif">${U.film}</h2><p>${films.length > 1 ? U.filmText2 : U.filmText}</p>
+        <div class="film-row${films.length > 1 ? " two" : ""}">${films.map(f => { const v = `${window.IKDU_ASSETS}/video/${f.file}`;
+          return `<div class="film-frame" style="--fr:${f.ratio}"><video muted loop playsinline preload="none" poster="${v}-poster.jpg" aria-label="${f.tag ? U.filmTags[f.tag] + ": " : ""}${U.filmAlt}"><source src="${v}.mp4" type="video/mp4"></video>
+          <button class="film-btn label" type="button"></button>${f.tag ? `<span class="chip3d">${U.filmTags[f.tag]}</span>` : ""}</div>`; }).join("")}</div></section>`);
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      document.querySelectorAll("#film .film-frame").forEach(frame => {
+        const vid = frame.querySelector("video"), btn = frame.querySelector(".film-btn");
+        vid.muted = true;
+        let wanted = !reduce;   // false once the visitor pauses it
+        const label = () => { btn.textContent = vid.paused ? U.play : U.pause; };
+        const play = () => { const p = vid.play(); if (p) p.catch(() => {}); };   // a phone in low-power mode may refuse: the Play button stays
+        btn.addEventListener("click", () => { wanted = vid.paused; wanted ? play() : vid.pause(); });
+        vid.addEventListener("click", () => btn.click());
+        vid.addEventListener("play", label); vid.addEventListener("pause", label);
+        new IntersectionObserver(([e]) => { if (e.isIntersecting && wanted) play(); else if (!e.isIntersecting) vid.pause(); }, { threshold: .35 }).observe(vid);
+        label();
+      });
+    }
+
     // Gallery: wide photos full width and uncropped; tall photos side by side in pairs (a lone one sits centred)
     const g = document.getElementById("gallery");
     g.innerHTML = "";   // pre-rendered page: start the gallery fresh
@@ -290,7 +330,7 @@
     const nFirst = picks?.home[nk]?.[0] || all[nk][all[nk].length - 1].f;
     const next = document.getElementById("next");
     next.href = `${nk}.html`;
-    const nextImg = next.querySelector("img"); (nextImg.closest("picture") || nextImg).outerHTML = ikduPic(nk + "/" + nFirst, { alt: "" });
+    const nextImg = next.querySelector("img"); (nextImg.closest("picture") || nextImg).outerHTML = ikduPic(nk + "/" + nFirst, { alt: "", max: 1600 });
     next.querySelector("h3").textContent = NAME(nk);
     // Jump to a section if the link asks for one (e.g. l-villa.html#ba)
     const h = location.hash.slice(1); if (h) setTimeout(() => document.getElementById(h)?.scrollIntoView(), 300);

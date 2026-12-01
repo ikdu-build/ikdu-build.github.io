@@ -71,7 +71,7 @@
 
   /* Below the hero: just enough to scroll and see the header change */
   .intro { max-width:760px; margin:120px auto; padding:0 24px; text-align:center; }
-  .intro h1 { font-family:var(--serif); font-weight:400; font-size:44px; margin-bottom:20px; }
+  .intro h1, .intro h2 { font-family:var(--serif); font-weight:400; font-size:44px; margin-bottom:20px; }
   .intro p { line-height:1.7; opacity:.8; }
 
   @media (max-width:760px) {
@@ -108,10 +108,13 @@
                              body.grouped .filters { position:sticky; top:64px; } }   /* phones: chip row stays on top in the category view so the highlight is visible */
 
   /* One-line positioning statement on the first project */
-  .tagline { position:absolute; z-index:2; top:0; left:0; right:0; padding:28px 40px 60px; text-align:center; color:#fff;
-             font-family:var(--serif); font-size:24px; letter-spacing:.01em;
-             background:linear-gradient(rgba(0,0,0,.35), transparent); text-shadow:0 1px 10px rgba(0,0,0,.35); }
-  @media (max-width:760px) { .tagline { font-size:17px; padding:18px 16px 44px; } }
+  /* Tagline as the page's statement (Amr, 2026-11-28): first thing in the beige section under the slideshow, centred Benton,
+     with air around it; it is what peeks in under the photo. */
+  .statement { font-family:var(--serif); font-weight:400; font-size:clamp(26px, 2.6vw, 38px); line-height:1.2; text-align:center;
+               max-width:900px; margin:6px auto 44px; color:var(--ink); }
+  .pgrid:has(.statement) { padding-top:14px; }   /* the whole line peeks in under the slideshow (about 72 px show) */
+  [dir="rtl"] .statement { font-family:var(--arabic); font-size:clamp(22px, 2.2vw, 32px); line-height:1.5; }
+  @media (max-width:760px) { .statement { font-size:23px; margin:4px auto 28px; } .pgrid:has(.statement) { padding-top:12px; } [dir="rtl"] .statement { font-size:20px; } }
 
   /* Phone turned sideways / short screens (2026-09-29): compact header with the emblem from the start (like the other pages),
      each project fills the screen below it, smaller caption so it fits */
@@ -120,7 +123,6 @@
     .project, .project:first-of-type { height:calc(100svh - 64px); }
     .logo .word { opacity:0; transform:scale(.8); } .logo .emblem { opacity:1; transform:scale(1); }
     .caption { bottom:20px; } .caption h2 { font-size:30px; } .caption p { margin:4px 0 8px; }
-    .tagline { font-size:16px; padding:12px 16px 36px; }
     .dots { bottom:16px; }
   }
 
