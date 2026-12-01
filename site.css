@@ -1,5 +1,13 @@
 /* Shared by every page: floating WhatsApp button, phone menu, contact block, footer */
 
+/* Arabic font, self-hosted (Amr, option A, 2026-12-01): IBM Plex Sans Arabic 300 + 400 (free, open font licence,
+   from github.com/google/fonts; licence in assets/fonts). No longer from the Adobe kit, so it keeps working after the
+   Adobe plan ends. The --arabic variable in each page CSS uses this name. make_site.py fixes the path for site\. */
+@font-face { font-family:"ikdu-plex-arabic"; src:url("assets/fonts/ikdu-plex-arabic-300.woff2") format("woff2");
+             font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:"ikdu-plex-arabic"; src:url("assets/fonts/ikdu-plex-arabic-400.woff2") format("woff2");
+             font-weight:400; font-style:normal; font-display:swap; }
+
 /* Header divider (Amr, option A, 2026-09-27): header and page share the light beige, so a thin camel line marks where the header ends.
    Same camel line as the Connect page's channel rows. box-sizing keeps the header height unchanged. */
 header { border-bottom:1px solid var(--camel); }
