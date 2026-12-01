@@ -19,7 +19,7 @@
                  gallery:["DSC09787.jpg", "DSC00057.jpg", "DSC09885.jpg", "DSC00011.jpg"] },
     "m-villa": { name:"M-Villa", sub:"Villa · Design + build · Mountain View, New Cairo", cover:"DSC09366.jpg",   // cover (Amr, 2026-09-28): the old first photo is also the "after" in before/after
                  facts:{ Location:"Mountain View, New Cairo", Type:"Residential · Villa", Scope:"Design + build", Year:"2026" },
-                 intro:"A raw concrete shell turned into a warm, calm home, designed and built by us. Open-book Italian marble runs across the floors, and the staircase has marble treads, a full-height timber slat screen and hidden step lighting.",
+                 intro:"A raw concrete shell turned into a warm, calm home, designed and built by us. Book-matched Italian marble runs across the floors, and the staircase has marble treads, a full-height timber slat screen and hidden step lighting.",
                  ba:[["20230917_135241.jpg","DSC09375.jpg"]],
                  detail:[["DSC09527.jpg","DSC09518.jpg","Hidden door · flush with the timber slat wall"],
                          ["DSC09530-HDR-2.jpg","DSC09538-HDR-1.jpg","Hidden bathroom storage · behind the mirror"]],
@@ -61,7 +61,7 @@
                      intro:"من الخرسانة إلى جلسة خارجية متكاملة: برجولة من خشب البيتش باين، وأريكة وبار وكاونتر وحوض مدمج وطاولة دوّارة، جميعها من التيرازو المصبوب في الموقع." },
     "m-villa":     { name:"M-Villa", sub:"فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة",
                      facts:{ "المكان":"ماونتن فيو، القاهرة الجديدة", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ", "السنة":"2026" },
-                     intro:"هيكل خرساني تحوّل إلى بيت دافئ وهادئ، من تصميمنا وتنفيذنا: أرضيات من الرخام الإيطالي بأسلوب أوبن بوك، ودرج بدرجات رخامية، وساتر من الشرائح الخشبية بطول الطابق، وإضاءة مخفية في الدرج." },
+                     intro:"هيكل خرساني تحوّل إلى بيت دافئ وهادئ، من تصميمنا وتنفيذنا: أرضيات من الرخام الإيطالي بأسلوب بوك ماتش، ودرج بدرجات رخامية، وساتر من الشرائح الخشبية بطول الطابق، وإضاءة مخفية في الدرج." },
     "l-villa": { name:"L-Villa", sub:"فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد",
                      facts:{ "المكان":"ليجندا، الشيخ زايد", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ، من الداخل والخارج", "السنة":"2023" },
                      intro:"فيلا في ليجندا، تم تشطيبها من الداخل والخارج: باركيه بنقشة هيرينجبون، ومطبخ خشبي كلاسيكي، وغرفة ملابس، وحمّامات من الحجر، ومدخل حجري جديد." },
