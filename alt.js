@@ -82,6 +82,12 @@ window.IKDU_ALT = {
   "sane/new.jpg": "Sane: timber shelving wall with art supplies",
   "sane/new-4.jpg": "Sane art table set for class: paper sheets and chalk on a timber table with turquoise stools",
   "sane/new-5.jpg": "Two children drawing at Sane on custom timber chairs, a painted sun on the floor",
+  "sane/B683608E-4465-4A96-A7F7-BF87F5D8CE59_1_201_a.jpg": "Sane finished: the white studio behind the garden, with timber fencing, turf and the poured path",
+  "sane/new-7.jpg": "Sane from above: a corner of the timber fence, turf and the concrete path beside the paving",
+  "sane/DSC04502-Edit-3.jpg": "Sane garden: a young tree in the circular planter, with turf and kids' furniture around it",
+  "sane/new-6.jpg": "Sane garden: turf and a green wheelbarrow by the white wall",
+  "sane/sane-kitchen.jpg": "Sane kitchen: L-shaped timber kitchen with a terrazzo worktop under a wide window, and a cloud-shaped ceiling light",
+  "sane/almaza-lounge.jpg": "Sane Almaza: curved timber bench with yellow cushions around a painted sun, timber shelving and the kitchen behind",
   // Connect page close-ups
   "connect/mirror-ceiling.jpg": "Close-up of the mirror mosaic ceiling at Polysh",
   "connect/polysh-terracotta-lattice.jpg": "Close-up of the terracotta wall and timber lattice at Polysh",

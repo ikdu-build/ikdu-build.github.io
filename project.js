@@ -3,8 +3,8 @@
   const PROJECTS = {
     "polysh":  { name:"Polysh", sub:"Nail spa · Full fit-out · Arkan, Sheikh Zayed",
                  facts:{ Location:"Arkan, Sheikh Zayed", Type:"Commercial · Nail spa", Scope:"Full fit-out + furniture", Year:"2025" },
-                 credit:"Original design by Sarah Awad. Built by IKDU for Saqala Studio.",   // Amr, 2026-10-25 (Sarah Awad asked to be credited under her name; final wording agreed by Amr and his cousin 2026-10-27; Saqala Studio is plain text for now (link to saqalastudio.com removed 2026-11-03, see README to restore))
-                 intro:"From bare concrete to the furniture, made to measure: terracotta walls and arched niches throughout.",
+                 credit:"Designed by Sarah Awad. Built by IKDU for Saqala Studio.",   // Amr, 2026-10-25 (Sarah Awad asked to be credited under her name; final wording agreed by Amr and his cousin 2026-10-27; Saqala Studio is plain text for now (link to saqalastudio.com removed 2026-11-03, see README to restore))
+                 intro:"From bare concrete to a nail spa, with the furniture made to measure.",
                  // film (2026-11-12): muted loop made from Amr's reel (assets/video/, see README); ratio = width / height
                  film:[{ file:"polysh-build-720", ratio:"9/16", tag:"build" }, { file:"polysh-reel-720", ratio:"9/16", tag:"done" }],   // build = tools/make_polysh_build_reel.py (Amr's site clips, 2026-11-13)
                  // gallery in this exact order (Amr, 2026-09-28): lounge, [massage room alcove | vault | vault in the mirror] full width (storefront is now the "after" of the shopfront sequence) (IMG_1862 removed)
@@ -12,14 +12,14 @@
     "s-roof":  { name:"S-Roof", sub:"Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed",
                  facts:{ Location:"Sodic Courtyard, Sheikh Zayed", Type:"Residential · Rooftop", Scope:"Design + build", Year:"2026" },
                  credit:"Designed with Saqala Studio. Built by IKDU.",   // Amr, 2026-10-25: co-designed with Saqala Studio
-                 intro:"Taken from bare concrete to a finished outdoor living room: a pitch pine pergola, and a couch, bar, counter, built-in sink and rotating table, all in terrazzo poured on site.",
+                 intro:"From bare concrete to an outdoor living room, with the couch, bar and rotating table poured in terrazzo on site.",
                  ba:[["IMG-20251218-WA0024.jpg","IMG-20251230-WA0007.jpg","IMG_1016-soft.jpg"]],
                  detail:[["DSC09938.jpg","DSC09947.jpg","Rotating table · tucks into the counter"]],
                  // gallery in this exact order (Amr, 2026-09-28): the whole-roof overview first, then the close-ups
                  gallery:["DSC09787.jpg", "DSC00057.jpg", "DSC09885.jpg", "DSC00011.jpg"] },
     "m-villa": { name:"M-Villa", sub:"Villa · Design + build · Mountain View, New Cairo", cover:"DSC09366.jpg",   // cover (Amr, 2026-09-28): the old first photo is also the "after" in before/after
                  facts:{ Location:"Mountain View, New Cairo", Type:"Residential · Villa", Scope:"Design + build", Year:"2026" },
-                 intro:"A raw concrete shell turned into a warm, calm home, designed and built by us. Book-matched Italian marble runs across the floors, and the staircase has marble treads, a full-height timber slat screen and hidden step lighting.",
+                 intro:"From a raw concrete shell to a home, with book-matched Italian marble across the floors.",
                  ba:[["20230917_135241.jpg","DSC09375.jpg"]],
                  detail:[["DSC09527.jpg","DSC09518.jpg","Hidden door · flush with the timber slat wall"],
                          ["DSC09530-HDR-2.jpg","DSC09538-HDR-1.jpg","Hidden bathroom storage · behind the mirror"]],
@@ -28,22 +28,26 @@
     "l-villa":    { name:"L-Villa", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC05117--1.jpg",   // street front, lamp post kept (Amr 2026-11-28)
                 
                  facts:{ Location:"Legenda, Sheikh Zayed", Type:"Residential · Villa", Scope:"Design + build, inside + out", Year:"2023" },
-                 intro:"A villa in Legenda, finished inside and out: herringbone parquet, a classic timber kitchen, a walk-in dressing room, stone bathrooms and a new stone entrance.",
+                 intro:"From a concrete structure to a home finished inside and out: our first big project.",
                  ba:[["20230329_110331.jpg","DSC01968.jpg"]],
                  // fixed order (Amr, 2026-10-01): the gallery ends on the garden terrace with the palm tree, after the bathrooms
                  gallery:["DSC01954.jpg", "DSC02012.jpg", "DSC05037--1.jpg", "DSC01964.jpg", "DSC01988.jpg", "DSC01948.jpg", "DSC01972.jpg", "DSC05057--1.jpg"] },   // 2026-11-26: pro shoot adds street front, dining, terrace (DSC05057 in place of DSC02021, Amr confirmed 2026-11-30); DSC01980 out (rumpled throw)
     // L-Villa II (Amr, 2026-09-29): L-Villa's mirror twin next door; its own page with the 4 real photos from the pro shoot. More after its full shoot.
     "l-villa-2":  { name:"L-Villa II", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC05012--1.jpg",   // pro shoot 2026-11-25 (Amr 26 Nov: the 4 old photos replaced)
                  facts:{ Location:"Legenda, Sheikh Zayed", Type:"Residential · Villa", Scope:"Design + build, inside + out", Year:"2024" },
-                 intro:"The mirror twin of L-Villa, right next door in Legenda, finished inside and out to the same standard.",
+                 intro:"From a concrete structure to L-Villa's mirror twin next door, finished to the same standard.",
                  gallery:[["DSC05157--1.jpg", "DSC05267--1.jpg"], "DSC04906.jpg", ["DSC04921.jpg", "DSC04637.jpg"], "DSC04766.jpg", ["DSC04971.jpg", "DSC05239--1.jpg"], "DSC05184--1.jpg"] },   // DSC04696 bathroom off for now (Amr 2026-11-30), back when the photographer sends the fixed version;   // door outside + in, hall, glass stair + upper hall, living, parquet room + close-up, bathroom, roof (2026-11-26; living room = DSC04766, which also shows the kitchen (Amr 2026-11-28), in place of DSC04746)
     "sane":    { name:"Sane", sub:"Kids' art space · Masyaf & Almaza, North Coast", cover:"8379CE78-E7CE-4747-A89E-ADBB7ABB8C41_1_201_a.jpg",
                  facts:{ Location:"Masyaf & Almaza, North Coast", Type:"Education · Kids' space", Scope:"Landscape · Interiors · Furniture", Year:"2025" },
-                 intro:"A garden classroom for a kids' art space: a circular path poured on site, turf, timber fencing and custom children's furniture.",
-                 film:[{ file:"sane-build-720", ratio:"9/16", tag:"build" }, { file:"sane-done-720", ratio:"9/16", tag:"done" }],   // tools/make_sane_reels.py (Amr's site clips, 2026-11-13)
-                 ba:[["20250712_013724.jpg","20250712_200146.jpg","C361BE98-8ECD-4E9E-B90A-B857DB3771C2_1_201_a.jpg"]],
-                 // gallery in this exact order (Amr, 2026-09-28): [new-4 tall | new-5 wide] side by side at the end
-                 gallery:["20250823-DSC04416-Edit.jpg", "new-2.jpg", "new.jpg", ["new-4.jpg", "new-5.jpg"]] }
+                 intro:"From a bare shell to a kids' art space, fitted out inside and in the garden.",
+                 credit:"Designed by Saqala Studio, who built it with IKDU.",   // Amr 2026-12-06 ("go 1", via Marketing); Saqala Studio plain text like Polysh/S-Roof (2026-11-03 rule)
+                 // films dropped (Amr 2026-12-06): the shell shots suggest IKDU built the building, the wet path showed an irrigation
+                 // issue fixed later, and it's phone footage only. Script + clips kept: put back film:[{ file:"sane-build-720", ratio:"9/16",
+                 // tag:"build" }, { file:"sane-done-720", ratio:"9/16", tag:"done" }] and empty SKIP_NAMES in make_site.py to restore.
+                 ba:[["20250712_013724.jpg","20250712_200146.jpg","B683608E-4465-4A96-A7F7-BF87F5D8CE59_1_201_a.jpg"]],   // after = B683608E so C361BE98 can close the page (Amr 2026-12-06, option A)
+                 // gallery (Amr 2026-12-06): landscape first (his real work), then a few interiors, ending on C361BE98 full width.
+                 // new-2 / new / new-4 (furniture filler) taken off; the Masyaf kitchen from Downloads left out (447 px, too small)
+                 gallery:["new-7.jpg", ["DSC04502-Edit-3.jpg", "new-6.jpg"], "sane-kitchen.jpg", ["almaza-lounge.jpg", "20250823-DSC04416-Edit.jpg"], "new-5.jpg", "C361BE98-8ECD-4E9E-B90A-B857DB3771C2_1_201_a.jpg"] }
   };
 
   const key = document.body.dataset.project;   // each project page says which project it is: <body data-project="l-villa">
@@ -53,24 +57,25 @@
   const PROJECTS_AR = {
     "polysh":      { name:"Polysh", sub:"سبا أظافر · تشطيب وتجهيز كامل · أركان، الشيخ زايد",
                      facts:{ "المكان":"أركان، الشيخ زايد", "النوع":"تجاري · سبا أظافر", "نطاق العمل":"تشطيب وتجهيز كامل + الأثاث", "السنة":"2025" },
-                     credit:"التصميم الأصلي: سارة عوض. التنفيذ: إكدو لصالح Saqala Studio.",
-                     intro:"من الخرسانة حتى الأثاث، مصنوع على المقاس: جدران تيراكوتا ونيشات مقوّسة في أرجاء المكان." },
+                     credit:"التصميم: سارة عوض. التنفيذ: إكدو لصالح Saqala Studio.",
+                     intro:"من الخرسانة إلى سبا للأظافر، مع أثاث مصنوع على المقاس." },
     "s-roof":      { name:"S-Roof", sub:"سطح · تصميم وتنفيذ · سوديك كورتيارد، الشيخ زايد",
                      facts:{ "المكان":"سوديك كورتيارد، الشيخ زايد", "النوع":"سكني · سطح", "نطاق العمل":"تصميم وتنفيذ", "السنة":"2026" },
                      credit:"صُمّم بالتعاون مع Saqala Studio، ونفّذته إكدو.",
-                     intro:"من الخرسانة إلى جلسة خارجية متكاملة: برجولة من خشب البيتش باين، وأريكة وبار وكاونتر وحوض مدمج وطاولة دوّارة، جميعها من التيرازو المصبوب في الموقع." },
+                     intro:"من الخرسانة إلى جلسة خارجية متكاملة، مع أريكة وبار وطاولة دوّارة من التيرازو المصبوب في الموقع." },
     "m-villa":     { name:"M-Villa", sub:"فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة",
                      facts:{ "المكان":"ماونتن فيو، القاهرة الجديدة", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ", "السنة":"2026" },
-                     intro:"هيكل خرساني تحوّل إلى بيت دافئ وهادئ، من تصميمنا وتنفيذنا: أرضيات من الرخام الإيطالي بأسلوب بوك ماتش، ودرج بدرجات رخامية، وساتر من الشرائح الخشبية بطول الطابق، وإضاءة مخفية في الدرج." },
+                     intro:"من هيكل خرساني إلى بيت متكامل، مع رخام إيطالي بأسلوب بوك ماتش يمتد عبر الأرضيات." },
     "l-villa": { name:"L-Villa", sub:"فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد",
                      facts:{ "المكان":"ليجندا، الشيخ زايد", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ، من الداخل والخارج", "السنة":"2023" },
-                     intro:"فيلا في ليجندا، تم تشطيبها من الداخل والخارج: باركيه بنقشة هيرينجبون، ومطبخ خشبي كلاسيكي، وغرفة ملابس، وحمّامات من الحجر، ومدخل حجري جديد." },
+                     intro:"من هيكل خرساني إلى بيت مكتمل من الداخل والخارج: أول مشروع كبير لنا." },
     "l-villa-2": { name:"L-Villa II", sub:"فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد",
                      facts:{ "المكان":"ليجندا، الشيخ زايد", "النوع":"سكني · فيلا", "نطاق العمل":"تصميم وتنفيذ، من الداخل والخارج", "السنة":"2024" },
-                     intro:"التوأم المعكوس لـ L-Villa، بجوارها مباشرة في ليجندا، وتم تشطيبها من الداخل والخارج بالمستوى نفسه." },
+                     intro:"من هيكل خرساني إلى التوأم المعكوس لـ L-Villa بجوارها، بالمستوى نفسه." },
     "sane":        { name:"Sane", sub:"مساحة فنية للأطفال · مصياف وألماظة، الساحل الشمالي",
                      facts:{ "المكان":"مصياف وألماظة، الساحل الشمالي", "النوع":"تعليمي · مساحة للأطفال", "نطاق العمل":"تنسيق حدائق · تشطيب داخلي · أثاث", "السنة":"2025" },
-                     intro:"فصل في الحديقة لمساحة فنية للأطفال: ممشى دائري مصبوب في الموقع، ونجيلة، وسور خشبي، وأثاث مصمّم خصيصًا للأطفال." }
+                     intro:"من هيكل خالٍ إلى مساحة فنية للأطفال، جُهّزت من الداخل وفي الحديقة.",
+                     credit:"التصميم: Saqala Studio، والتنفيذ بالشراكة مع إكدو." }
   };
   // Detail-slider captions in Arabic, by the first ("closed") photo
   const DETAIL_AR = { "DSC09938.jpg": "طاولة دوّارة · تختفي داخل كاونتر التيرازو", "DSC09530-HDR-2.jpg": "تخزين مخفي في الحمّام · خلف المرآة", "DSC09527.jpg": "باب مخفي · على مستوى جدار الشرائح الخشبية" };
