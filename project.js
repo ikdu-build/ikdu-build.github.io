@@ -40,7 +40,7 @@
     "sane":    { name:"Sane", sub:"Kids' art space · Masyaf & Almaza, North Coast", cover:"8379CE78-E7CE-4747-A89E-ADBB7ABB8C41_1_201_a.jpg",
                  facts:{ Location:"Masyaf & Almaza, North Coast", Type:"Education · Kids' space", Scope:"Landscape · Interiors · Furniture", Year:"2025" },
                  intro:"From a bare shell to a summer school made for play, fitted out inside and in the garden, from the concrete pathways to the children's furniture.",
-                 credit:"Designed by Saqala Studio, who built it with IKDU.",   // Amr 2026-12-06 ("go 1", via Marketing); Saqala Studio plain text like Polysh/S-Roof (2026-11-03 rule)
+                 credit:"Designed by Saqala Studio, built with IKDU.",   // Amr 2026-12-06 ("go 1", via Marketing); Saqala Studio plain text like Polysh/S-Roof (2026-11-03 rule)
                  // films dropped (Amr 2026-12-06): the shell shots suggest IKDU built the building, the wet path showed an irrigation
                  // issue fixed later, and it's phone footage only. Script + clips kept: put back film:[{ file:"sane-build-720", ratio:"9/16",
                  // tag:"build" }, { file:"sane-done-720", ratio:"9/16", tag:"done" }] and empty SKIP_NAMES in make_site.py to restore.
