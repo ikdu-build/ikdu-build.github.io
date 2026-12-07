@@ -49,6 +49,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://ikdu.build/ar/transformation.html"/>
   </url>
   <url>
+    <loc>https://ikdu.build/furniture.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ikdu.build/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ikdu.build/ar/furniture.html"/>
+  </url>
+  <url>
+    <loc>https://ikdu.build/ar/furniture.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ikdu.build/furniture.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ikdu.build/ar/furniture.html"/>
+  </url>
+  <url>
     <loc>https://ikdu.build/l-villa.html</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ikdu.build/l-villa.html"/>

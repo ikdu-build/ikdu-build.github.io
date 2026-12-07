@@ -159,6 +159,10 @@
     .crt-btn { display:flex; justify-content:center; }
   }
   @media (max-height:500px) and (orientation:landscape) { .cr-teaser { padding:24px 40px; gap:24px; } .crt-img { aspect-ratio:1; } }
+  /* Furniture band right after it (Amr, option A, 2026-12-07): no cream fill, photos on the other side, so the two bands read as two */
+  .fu-teaser { grid-template-columns:1fr 1.4fr; background:none; }
+  .fu-teaser .crt-pair { order:2; }
+  @media (max-width:760px) { .fu-teaser { grid-template-columns:1fr; } .fu-teaser .crt-pair { order:0; } }
 
 
   /* ---- Home layout A (Amr, 2026-10-19): opening slideshow of all projects, then the project grid, Concept -> Reality, What we do ---- */

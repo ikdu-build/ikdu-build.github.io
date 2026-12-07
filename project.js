@@ -31,7 +31,7 @@
                  intro:"From a concrete structure to a home finished inside and out: our first big project.",
                  ba:[["20230329_110331.jpg","DSC01968.jpg"]],
                  // fixed order (Amr, 2026-10-01): the gallery ends on the garden terrace with the palm tree, after the bathrooms
-                 gallery:["DSC01954.jpg", "DSC02012.jpg", "DSC05037--1.jpg", "DSC01964.jpg", "DSC01988.jpg", "DSC01948.jpg", "DSC01972.jpg", "DSC05057--1.jpg"] },   // 2026-11-26: pro shoot adds street front, dining, terrace (DSC05057 in place of DSC02021, Amr confirmed 2026-11-30); DSC01980 out (rumpled throw)
+                 gallery:["DSC01954.jpg", "DSC02012.jpg", "DSC05037--1.jpg", "DSC01964.jpg", "DSC01988.jpg", "DSC01948.jpg", "DSC01972.jpg", "DSC02021.jpg"] },   // 2026-11-26: pro shoot adds street front, dining, terrace; DSC01980 out (rumpled throw). 2026-12-07 (Amr): ends on DSC02021 again (the cool, empty terrace), DSC05057 (warm, with furniture) out
     // L-Villa II (Amr, 2026-09-29): L-Villa's mirror twin next door; its own page with the 4 real photos from the pro shoot. More after its full shoot.
     "l-villa-2":  { name:"L-Villa II", sub:"Villa · Design + build · Legenda, Sheikh Zayed", cover:"DSC05012--1.jpg",   // pro shoot 2026-11-25 (Amr 26 Nov: the 4 old photos replaced)
                  facts:{ Location:"Legenda, Sheikh Zayed", Type:"Residential · Villa", Scope:"Design + build, inside + out", Year:"2024" },

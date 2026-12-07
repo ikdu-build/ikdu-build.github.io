@@ -4,13 +4,13 @@ const H = window.IKDU_AR ? {
           "m-villa": ["M-Villa", "فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة"], "l-villa": ["L-Villa", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "l-villa-2": ["L-Villa II", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "sane": ["Sane", "مساحة فنية للأطفال · مصياف وألماظة، الساحل الشمالي"] },
   by: " من إكدو", jump: "روح لقسم", all: "جميع المشاريع", jumpNav: "فئات المشاريع", count: n => n === 1 ? "مشروع واحد" : `${n} مشاريع`,
   nextQ: "مشروعك التالي؟", talk: "تحدّث معنا &larr;", ours: "مشاريعنا", oursSub: "اضغط على أي مشروع لمشاهدته.", what: "ما نقدّمه", svc: [["تصميم وتنفيذ", "services"], ["أنت تصمّم، ونحن ننفّذ", "services"], ["أثاث", "services"]], more: "من نحن وخدماتنا &larr;", down: "مشاريعنا",
-  view: "شاهد المشروع &larr;", cr: { h: "من التصميم إلى التنفيذ", p: "تصميمات ثلاثية الأبعاد بجانب الأماكن التي سلّمناها.", btn: "شاهدها جنبًا إلى جنب &larr;", r: "تصميم ثلاثي الأبعاد", d: "تم التنفيذ" }, tagline: "تصميمات ومقاولات وتشطيبات بنظام تسليم المفتاح في جميع أنحاء مصر."
+  view: "شاهد المشروع &larr;", cr: { h: "من التصميم إلى التنفيذ", p: "تصميمات ثلاثية الأبعاد بجانب الأماكن التي سلّمناها.", btn: "شاهدها جنبًا إلى جنب &larr;", r: "تصميم ثلاثي الأبعاد", d: "تم التنفيذ" }, fu: { h: "أثاث على المقاس", p: "مطابخ، غرف ملابس، دواليب، سراير وقطع لغرف المعيشة.", btn: "شاهد الأثاث &larr;" }, tagline: "تصميمات ومقاولات وتشطيبات بنظام تسليم المفتاح في جميع أنحاء مصر."
 } : {
   info: { "polysh": ["Polysh", "Nail spa · Full fit-out · Arkan, Sheikh Zayed"], "s-roof": ["S-Roof", "Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed"],
           "m-villa": ["M-Villa", "Villa · Design + build · Mountain View, New Cairo"], "l-villa": ["L-Villa", "Villa · Design + build · Legenda, Sheikh Zayed"], "l-villa-2": ["L-Villa II", "Villa · Design + build · Legenda, Sheikh Zayed"], "sane": ["Sane", "Kids' art space · Masyaf & Almaza, North Coast"] },
   by: " by IKDU", jump: "go to", all: "All projects", jumpNav: "Project categories", count: n => n === 1 ? "1 project" : `${n} projects`,
   nextQ: "Your project next?", talk: "Talk to us &rarr;", ours: "Our projects", oursSub: "Tap any project to see it.", what: "What we do", svc: [["Design + Build", "services"], ["You design, we build", "services"], ["Furniture", "services"]], more: "About &amp; Services &rarr;", down: "Our projects",
-  view: "View project &rarr;", cr: { h: "From 3D concept to reality", p: "3D designs next to the finished spaces we delivered.", btn: "See them side by side &rarr;", r: "3D concept", d: "Delivered" }, tagline: "Design, contracting & turnkey fit-out across Egypt."
+  view: "View project &rarr;", cr: { h: "From 3D concept to reality", p: "3D designs next to the finished spaces we delivered.", btn: "See them side by side &rarr;", r: "3D concept", d: "Delivered" }, fu: { h: "Furniture, made to measure", p: "Kitchens, dressing rooms, wardrobes, beds and living-room pieces.", btn: "See the furniture &rarr;" }, tagline: "Design, contracting & turnkey fit-out across Egypt."
 };
   // Home layout (Amr, 2026-10-19, option A): visitors got stuck on the full-screen first project, "Projects" showed the same
   // page again and most missed Concept -> Reality. Now: 1) a shorter opening slideshow cycling through every project (caption +
@@ -51,6 +51,11 @@ const H = window.IKDU_AR ? {
         <span class="crt-img">${ikduPic("polysh/render-p08.jpg", { alt: H.cr.r, sizes: "(max-width:760px) 50vw, 40vw" })}<em>${H.cr.r}</em></span>
         <span class="crt-img">${ikduPic("polysh/DSC02600.jpg", { alt: H.cr.d, sizes: "(max-width:760px) 50vw, 40vw" })}<em>${H.cr.d}</em></span></a>
       <div class="crt-text"><h2>${H.cr.h}</h2><p>${H.cr.p}</p><a class="crt-btn" href="transformation.html">${H.cr.btn}</a></div></section>`);
+    // 3b) Furniture (Amr, option A, 2026-12-07): same band, photos on the other side
+    main.insertAdjacentHTML("beforeend", `<section class="cr-teaser fu-teaser" id="fu-teaser"><a href="furniture.html" class="crt-pair">
+        <span class="crt-img">${ikduPic("l-villa/DSC01915.jpg", { alt: ikduAlt("l-villa/DSC01915.jpg", "L-Villa"), sizes: "(max-width:760px) 50vw, 40vw" })}</span>
+        <span class="crt-img">${ikduPic("l-villa/DSC01957.jpg", { alt: ikduAlt("l-villa/DSC01957.jpg", "L-Villa"), sizes: "(max-width:760px) 50vw, 40vw" })}</span></a>
+      <div class="crt-text"><h2>${H.fu.h}</h2><p>${H.fu.p}</p><a class="crt-btn" href="furniture.html">${H.fu.btn}</a></div></section>`);
     // 4) "What we do": the existing intro text gets a heading and the three services
     const intro = document.querySelector(".intro");
     if (intro) {

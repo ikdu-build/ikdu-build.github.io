@@ -1,0 +1,26 @@
+/* Furniture page (furniture.html, made by tools/make_furniture.py). Loaded after project.css + site.css + transformation.css:
+   reuses the Concept -> Reality layout (cr-*): rows of 1 or 2 photos at the same height, stacked on phones.
+   Each photo has its own caption + a link to its project (Amr, option A, 2026-12-07). */
+.fu-jump { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 22px; margin-top:28px; font-size:12px; letter-spacing:.2em; text-transform:uppercase; }
+.fu-jump a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--camel); padding-bottom:3px; }
+.fu-jump a:hover { color:var(--brown); }
+[dir="rtl"] .fu-jump { letter-spacing:0; font-size:14px; }
+.fu-group { scroll-margin-top:84px; }
+.fu-row { margin-bottom:40px; }
+.fu-item { margin:0; background:none; }
+.fu-item picture { display:block; background:#000; }
+.fu-item figcaption { margin-top:10px; font-size:15px; line-height:1.5; }
+.fu-cap { font-family:inherit; }
+.fu-proj { margin-inline-start:8px; font-size:12px; letter-spacing:.15em; text-transform:uppercase; color:var(--ink); text-decoration:none;
+           border-bottom:1px solid var(--camel); padding-bottom:2px; white-space:nowrap; }
+.fu-proj:hover { color:var(--brown); }
+.fu-credit { display:block; margin-top:4px; font-size:13px; color:rgba(0,0,0,.7); }
+[dir="rtl"] .fu-proj { letter-spacing:0; font-size:14px; }
+@media (max-width:760px) { .fu-row { margin-bottom:28px; } .fu-item figcaption { margin-bottom:12px; } }
+/* One caption per piece (Amr 2026-12-07): a piece's rows of photos sit close together, the caption under the last row */
+.fu-piece { margin:0 0 48px; }
+.fu-piece > .cr-row + .cr-row { margin-top:12px; }
+.fu-piece > figcaption, .fu-item > figcaption { margin-top:12px; text-align:center; font-size:15px; line-height:1.5; }
+.fu-side { margin-bottom:48px; }
+.fu-side .fu-piece { margin:0; }
+@media (max-width:760px) { .fu-piece { margin-bottom:32px; } .fu-piece > .cr-row + .cr-row { margin-top:8px; } .fu-side { gap:32px; margin-bottom:32px; } }
