@@ -39,7 +39,7 @@
                  gallery:[["DSC05157--1.jpg", "DSC05267--1.jpg"], "DSC04906.jpg", ["DSC04921.jpg", "DSC04637.jpg"], "DSC04766.jpg", ["DSC04971.jpg", "DSC05239--1.jpg"], "DSC05184--1.jpg"] },   // DSC04696 bathroom off for now (Amr 2026-11-30), back when the photographer sends the fixed version;   // door outside + in, hall, glass stair + upper hall, living, parquet room + close-up, bathroom, roof (2026-11-26; living room = DSC04766, which also shows the kitchen (Amr 2026-11-28), in place of DSC04746)
     "sane":    { name:"Sane", sub:"Kids' art space · Masyaf & Almaza, North Coast", cover:"8379CE78-E7CE-4747-A89E-ADBB7ABB8C41_1_201_a.jpg",
                  facts:{ Location:"Masyaf & Almaza, North Coast", Type:"Education · Kids' space", Scope:"Landscape · Interiors · Furniture", Year:"2025" },
-                 intro:"From a bare shell to a kids' art space, fitted out inside and in the garden.",
+                 intro:"From a bare shell to a summer school made for play, fitted out inside and in the garden, from the concrete pathways to the children's furniture.",
                  credit:"Designed by Saqala Studio, who built it with IKDU.",   // Amr 2026-12-06 ("go 1", via Marketing); Saqala Studio plain text like Polysh/S-Roof (2026-11-03 rule)
                  // films dropped (Amr 2026-12-06): the shell shots suggest IKDU built the building, the wet path showed an irrigation
                  // issue fixed later, and it's phone footage only. Script + clips kept: put back film:[{ file:"sane-build-720", ratio:"9/16",
@@ -74,7 +74,7 @@
                      intro:"من هيكل خرساني إلى التوأم المعكوس لـ L-Villa بجوارها، بالمستوى نفسه." },
     "sane":        { name:"Sane", sub:"مساحة فنية للأطفال · مصياف وألماظة، الساحل الشمالي",
                      facts:{ "المكان":"مصياف وألماظة، الساحل الشمالي", "النوع":"تعليمي · مساحة للأطفال", "نطاق العمل":"تنسيق حدائق · تشطيب داخلي · أثاث", "السنة":"2025" },
-                     intro:"من هيكل خالٍ إلى مساحة فنية للأطفال، جُهّزت من الداخل وفي الحديقة.",
+                     intro:"من هيكل خالٍ إلى مدرسة صيفية مهيّأة للّعب، جُهّزت من الداخل وفي الحديقة، من الممرات الخرسانية إلى أثاث الأطفال.",
                      credit:"التصميم: Saqala Studio، والتنفيذ بالشراكة مع إكدو." }
   };
   // Detail-slider captions in Arabic, by the first ("closed") photo
