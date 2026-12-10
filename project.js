@@ -8,7 +8,7 @@
                  // film (2026-11-12): muted loop made from Amr's reel (assets/video/, see README); ratio = width / height
                  film:[{ file:"polysh-build-720", ratio:"9/16", tag:"build" }, { file:"polysh-reel-720", ratio:"9/16", tag:"done" }],   // build = tools/make_polysh_build_reel.py (Amr's site clips, 2026-11-13)
                  // gallery in this exact order (Amr, 2026-09-28): lounge, [massage room alcove | vault | vault in the mirror] full width (storefront is now the "after" of the shopfront sequence) (IMG_1862 removed)
-                 gallery:["DSC02645.jpg", "DSC02619.jpg", "DSC02600.jpg", ["20260510_215911-alcove.jpg", "20260510_215836.jpg", "20260510_215941.jpg"]] },
+                 gallery:["DSC02645.jpg", "DSC02619.jpg", "DSC02600.jpg", ["20260510_215911-alcove.jpg", "20260510_215836.jpg", "20260510_223606.jpg"], "IMG_0959.jpg"] },   // 2026-12-10 (Amr): only the mirror changes (223606, was 215941), old alcove + skylight kept; 223628 is used in Concept to Reality only; page closes on the storefront IMG_0959
     "s-roof":  { name:"S-Roof", sub:"Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed",
                  facts:{ Location:"Sodic Courtyard, Sheikh Zayed", Type:"Residential · Rooftop", Scope:"Design + build", Year:"2026" },
                  credit:"Designed with Saqala Studio. Built by IKDU.",   // Amr, 2026-10-25: co-designed with Saqala Studio
