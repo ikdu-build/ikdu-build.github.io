@@ -9,8 +9,8 @@
                  film:[{ file:"polysh-build-720", ratio:"9/16", tag:"build" }, { file:"polysh-reel-720", ratio:"9/16", tag:"done" }],   // build = tools/make_polysh_build_reel.py (Amr's site clips, 2026-11-13)
                  // gallery in this exact order (Amr, 2026-09-28): lounge, [massage room alcove | vault | vault in the mirror] full width (storefront is now the "after" of the shopfront sequence) (IMG_1862 removed)
                  gallery:["DSC02645.jpg", "DSC02619.jpg", "DSC02600.jpg", ["20260510_215911-alcove.jpg", "20260510_215836.jpg", "20260510_223606.jpg"], "IMG_0959.jpg"] },   // 2026-12-10 (Amr): only the mirror changes (223606, was 215941), old alcove + skylight kept; 223628 is used in Concept to Reality only; page closes on the storefront IMG_0959
-    "s-roof":  { name:"S-Roof", sub:"Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed",
-                 facts:{ Location:"Sodic Courtyard, Sheikh Zayed", Type:"Residential · Rooftop", Scope:"Design + build", Year:"2026" },
+    "s-roof":  { name:"S-Roof", sub:"Rooftop · Design + build · The Courtyards, Sodic, Sheikh Zayed",
+                 facts:{ Location:"The Courtyards, Sodic, Sheikh Zayed", Type:"Residential · Rooftop", Scope:"Design + build", Year:"2026" },
                  credit:"Designed with Saqala Studio. Built by IKDU.",   // Amr, 2026-10-25: co-designed with Saqala Studio
                  intro:"From bare concrete to an outdoor living room, with the couch, bar and rotating table poured in terrazzo on site.",
                  ba:[["IMG-20251218-WA0024.jpg","IMG-20251230-WA0007.jpg","IMG_1016-soft.jpg"]],
@@ -59,8 +59,8 @@
                      facts:{ "المكان":"أركان، الشيخ زايد", "النوع":"تجاري · سبا أظافر", "نطاق العمل":"تشطيب وتجهيز كامل + الأثاث", "السنة":"2025" },
                      credit:"التصميم: سارة عوض. التنفيذ: إكدو لصالح Saqala Studio.",
                      intro:"من الخرسانة إلى سبا للأظافر، مع أثاث مصنوع على المقاس." },
-    "s-roof":      { name:"S-Roof", sub:"سطح · تصميم وتنفيذ · سوديك كورتيارد، الشيخ زايد",
-                     facts:{ "المكان":"سوديك كورتيارد، الشيخ زايد", "النوع":"سكني · سطح", "نطاق العمل":"تصميم وتنفيذ", "السنة":"2026" },
+    "s-roof":      { name:"S-Roof", sub:"سطح · تصميم وتنفيذ · ذا كورتياردز، سوديك، الشيخ زايد",
+                     facts:{ "المكان":"ذا كورتياردز، سوديك، الشيخ زايد", "النوع":"سكني · سطح", "نطاق العمل":"تصميم وتنفيذ", "السنة":"2026" },
                      credit:"صُمّم بالتعاون مع Saqala Studio، ونفّذته إكدو.",
                      intro:"من الخرسانة إلى جلسة خارجية متكاملة، مع أريكة وبار وطاولة دوّارة من التيرازو المصبوب في الموقع." },
     "m-villa":     { name:"M-Villa", sub:"فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة",

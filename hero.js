@@ -1,12 +1,12 @@
 // Home page script, shared by hero.html (English) and ar/hero.html (Arabic). Text comes from H below.
 const H = window.IKDU_AR ? {
-  info: { "polysh": ["Polysh", "سبا أظافر · تشطيب وتجهيز كامل · أركان، الشيخ زايد"], "s-roof": ["S-Roof", "سطح · تصميم وتنفيذ · سوديك كورتيارد، الشيخ زايد"],
+  info: { "polysh": ["Polysh", "سبا أظافر · تشطيب وتجهيز كامل · أركان، الشيخ زايد"], "s-roof": ["S-Roof", "سطح · تصميم وتنفيذ · ذا كورتياردز، سوديك، الشيخ زايد"],
           "m-villa": ["M-Villa", "فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة"], "l-villa": ["L-Villa", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "l-villa-2": ["L-Villa II", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "sane": ["Sane", "مساحة فنية للأطفال · مصيف وألماظة، الساحل الشمالي"] },
   by: " من إكدو", jump: "روح لقسم", all: "جميع المشاريع", jumpNav: "فئات المشاريع", count: n => n === 1 ? "مشروع واحد" : `${n} مشاريع`,
   nextQ: "مشروعك التالي؟", talk: "تحدّث معنا &larr;", ours: "مشاريعنا", oursSub: "اضغط على أي مشروع لمشاهدته.", what: "ما نقدّمه", svc: [["تصميم وتنفيذ", "services"], ["أنت تصمّم، ونحن ننفّذ", "services"], ["أثاث", "services"]], more: "من نحن وخدماتنا &larr;", down: "مشاريعنا",
   view: "شاهد المشروع &larr;", cr: { h: "من التصميم إلى التنفيذ", p: "تصميمات ثلاثية الأبعاد بجانب الأماكن التي سلّمناها.", btn: "شاهدها جنبًا إلى جنب &larr;", r: "تصميم ثلاثي الأبعاد", d: "تم التنفيذ" }, fu: { h: "أثاث على المقاس", p: "مطابخ، غرف ملابس، دواليب، سراير وقطع لغرف المعيشة.", btn: "شاهد الأثاث &larr;" }, tagline: "تصميمات ومقاولات وتشطيبات بنظام تسليم المفتاح في جميع أنحاء مصر."
 } : {
-  info: { "polysh": ["Polysh", "Nail spa · Full fit-out · Arkan, Sheikh Zayed"], "s-roof": ["S-Roof", "Rooftop · Design + build · Sodic Courtyard, Sheikh Zayed"],
+  info: { "polysh": ["Polysh", "Nail spa · Full fit-out · Arkan, Sheikh Zayed"], "s-roof": ["S-Roof", "Rooftop · Design + build · The Courtyards, Sodic, Sheikh Zayed"],
           "m-villa": ["M-Villa", "Villa · Design + build · Mountain View, New Cairo"], "l-villa": ["L-Villa", "Villa · Design + build · Legenda, Sheikh Zayed"], "l-villa-2": ["L-Villa II", "Villa · Design + build · Legenda, Sheikh Zayed"], "sane": ["Sane", "Kids' art space · Masyaf & Almaza, North Coast"] },
   by: " by IKDU", jump: "go to", all: "All projects", jumpNav: "Project categories", count: n => n === 1 ? "1 project" : `${n} projects`,
   nextQ: "Your project next?", talk: "Talk to us &rarr;", ours: "Our projects", oursSub: "Tap any project to see it.", what: "What we do", svc: [["Design + Build", "services"], ["You design, we build", "services"], ["Furniture", "services"]], more: "About &amp; Services &rarr;", down: "Our projects",
