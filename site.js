@@ -9,9 +9,11 @@
   const waText = document.documentElement.lang === "ar"
     ? (waProject ? `مرحبًا إكدو، شاهدت مشروع ${waProject} على موقعكم وأود الاستفسار عن مشروع.`
       : waPage === "furniture" ? "مرحبًا إكدو، شاهدت صفحة الأثاث على موقعكم وأود الاستفسار عن قطعة على المقاس."
+      : waPage === "designers" ? "مرحبًا إكدو، أعمل في مجال التصميم ولدي مشروع للتنفيذ."
       : "مرحبًا إكدو، زرت موقعكم وأود الاستفسار عن مشروع.")
     : (waProject ? `Hello IKDU, I saw ${waProject} on your website and I'd like to ask about a project.`
       : waPage === "furniture" ? "Hello IKDU, I saw the furniture on your website and I'd like to ask about a made-to-measure piece."
+      : waPage === "designers" ? "Hello IKDU, I'm a designer and I have a project to build."
       : "Hello IKDU, I visited your website and I'd like to ask about a project.");
   const waLink = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(waText).replace(/'/g, "%27")}` : "#whatsapp";
   const WA_ICON = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>`;
@@ -72,7 +74,7 @@
 
   // Language switcher (عربي / EN): goes to the SAME page in the other language.
   // Only pages that exist in both languages get it; add a file name here when its twin is built.
-  const TWINS = ["hero.html", "about.html", "connect.html", "transformation.html", "furniture.html",
+  const TWINS = ["hero.html", "about.html", "connect.html", "transformation.html", "furniture.html", "designers.html",
                  "l-villa.html", "l-villa-2.html", "polysh.html", "s-roof.html", "sane.html", "m-villa.html"];
   const file = (location.pathname.split("/").pop() || "hero.html").replace(/^index\.html$/, "hero.html");   // live home = index.html (copy of hero.html)
   // Pages are pre-rendered at build time (make_site.py), so the menu, footer, WhatsApp button etc. may already be in the HTML.
@@ -147,7 +149,7 @@
   ];
   document.body.insertAdjacentHTML("beforeend", `<footer class="site-footer">
     <img src="${A}/web/brand/bilingual-handdrawn.png" alt="IKDU إكدو">
-    <div class="mid"><div class="links"><a href="hero.html">${T.projects}</a><a href="transformation.html">${T.cr}</a><a href="furniture.html">${T.furn}</a><a href="about.html">${T.about}</a><a href="connect.html">${T.connect}</a></div>
+    <div class="mid"><div class="links"><a href="hero.html">${T.projects}</a><a href="transformation.html">${T.cr}</a><a href="furniture.html">${T.furn}</a><a href="designers.html">${AR ? "للمصممين" : "For designers"}</a><a href="about.html">${T.about}</a><a href="connect.html">${T.connect}</a></div>
     <div class="social">${SOCIAL.map(([h, label, ico, ltr]) => `<a href="${h}" aria-label="${label}"${ltr ? ' dir="ltr"' : ""}>${ico}<span>${label}</span></a>`).join("")}</div></div>
     <small>${T.place}</small></footer>`);
 
@@ -178,7 +180,7 @@
   if (COUNTER.id && location.hostname === "ikdu.build") {
     const s = document.createElement("script"); s.defer = true; s.src = COUNTER.src; s.dataset.websiteId = COUNTER.id; document.head.appendChild(s);
     // Time on this page: seconds it was on screen until the visitor left it or switched away, sent once. Shows under Events > Properties, one line per page.
-    const name = (waProject || { hero: "Home", index: "Home", about: "About", connect: "Contact", furniture: "Furniture", transformation: "Concept to Reality" }[waPage] || waPage) + (AR ? " (Arabic)" : "");
+    const name = (waProject || { hero: "Home", index: "Home", about: "About", connect: "Contact", furniture: "Furniture", designers: "For designers", transformation: "Concept to Reality" }[waPage] || waPage) + (AR ? " (Arabic)" : "");
     let from = document.visibilityState === "visible" ? performance.now() : null;
     const leave = () => {
       if (from === null || !window.umami) return;

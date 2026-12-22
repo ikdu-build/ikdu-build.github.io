@@ -3,13 +3,13 @@ const H = window.IKDU_AR ? {
   info: { "polysh": ["Polysh", "سبا أظافر · تشطيب وتجهيز كامل · أركان، الشيخ زايد"], "s-roof": ["S-Roof", "سطح · تصميم وتنفيذ · ذا كورتياردز، سوديك، الشيخ زايد"],
           "m-villa": ["M-Villa", "فيلا · تصميم وتنفيذ · ماونتن فيو، القاهرة الجديدة"], "l-villa": ["L-Villa", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "l-villa-2": ["L-Villa II", "فيلا · تصميم وتنفيذ · ليجندا، الشيخ زايد"], "sane": ["Sane", "مساحة فنية للأطفال · مصيف وألماظة، الساحل الشمالي"] },
   by: " من إكدو", jump: "روح لقسم", all: "جميع المشاريع", jumpNav: "فئات المشاريع", count: n => n === 1 ? "مشروع واحد" : `${n} مشاريع`,
-  nextQ: "مشروعك التالي؟", talk: "تحدّث معنا &larr;", ours: "مشاريعنا", oursSub: "اضغط على أي مشروع لمشاهدته.", what: "ما نقدّمه", svc: [["تصميم وتنفيذ", "services"], ["أنت تصمّم، ونحن ننفّذ", "services"], ["أثاث", "services"]], more: "من نحن وخدماتنا &larr;", down: "مشاريعنا",
+  nextQ: "مشروعك التالي؟", talk: "تحدّث معنا &larr;", ours: "مشاريعنا", oursSub: "اضغط على أي مشروع لمشاهدته.", what: "ما نقدّمه", svc: [["تصميم وتنفيذ", "services"], ["أنت تصمّم، ونحن ننفّذ", "designers"], ["أثاث", "services"]], more: "من نحن وخدماتنا &larr;", down: "مشاريعنا",
   view: "شاهد المشروع &larr;", cr: { h: "من التصميم إلى التنفيذ", p: "تصميمات ثلاثية الأبعاد بجانب الأماكن التي سلّمناها.", btn: "شاهدها جنبًا إلى جنب &larr;", r: "تصميم ثلاثي الأبعاد", d: "تم التنفيذ" }, fu: { h: "أثاث على المقاس", p: "مطابخ، غرف ملابس، دواليب، سراير وقطع لغرف المعيشة.", btn: "شاهد الأثاث &larr;" }, tagline: "تصميمات ومقاولات وتشطيبات بنظام تسليم المفتاح في جميع أنحاء مصر."
 } : {
   info: { "polysh": ["Polysh", "Nail spa · Full fit-out · Arkan, Sheikh Zayed"], "s-roof": ["S-Roof", "Rooftop · Design + build · The Courtyards, Sodic, Sheikh Zayed"],
           "m-villa": ["M-Villa", "Villa · Design + build · Mountain View, New Cairo"], "l-villa": ["L-Villa", "Villa · Design + build · Legenda, Sheikh Zayed"], "l-villa-2": ["L-Villa II", "Villa · Design + build · Legenda, Sheikh Zayed"], "sane": ["Sane", "Kids' art space · Masyaf & Almaza, North Coast"] },
   by: " by IKDU", jump: "go to", all: "All projects", jumpNav: "Project categories", count: n => n === 1 ? "1 project" : `${n} projects`,
-  nextQ: "Your project next?", talk: "Talk to us &rarr;", ours: "Our projects", oursSub: "Tap any project to see it.", what: "What we do", svc: [["Design + Build", "services"], ["You design, we build", "services"], ["Furniture", "services"]], more: "About &amp; Services &rarr;", down: "Our projects",
+  nextQ: "Your project next?", talk: "Talk to us &rarr;", ours: "Our projects", oursSub: "Tap any project to see it.", what: "What we do", svc: [["Design + Build", "services"], ["You design, we build", "designers"], ["Furniture", "services"]], more: "About &amp; Services &rarr;", down: "Our projects",
   view: "View project &rarr;", cr: { h: "From 3D concept to reality", p: "3D designs next to the finished spaces we delivered.", btn: "See them side by side &rarr;", r: "3D concept", d: "Delivered" }, fu: { h: "Furniture, made to measure", p: "Kitchens, dressing rooms, wardrobes, beds and living-room pieces.", btn: "See the furniture &rarr;" }, tagline: "Design, contracting & turnkey fit-out across Egypt."
 };
   // Home layout (Amr, 2026-10-19, option A): visitors got stuck on the full-screen first project, "Projects" showed the same
@@ -61,7 +61,7 @@ const H = window.IKDU_AR ? {
     if (intro) {
       intro.querySelectorAll(".what, .svc-links, .more").forEach(e => e.remove());   // pre-rendered copies
       intro.insertAdjacentHTML("afterbegin", `<p class="what label">${H.what}</p>`);
-      intro.insertAdjacentHTML("beforeend", `<div class="svc-links">${H.svc.map(([t, a]) => `<a href="about.html#${a}">${t}</a>`).join("")}</div><a class="more" href="about.html">${H.more}</a>`);
+      intro.insertAdjacentHTML("beforeend", `<div class="svc-links">${H.svc.map(([t, a]) => `<a href="${a === "designers" ? "designers.html" : "about.html#" + a}">${t}</a>`).join("")}</div><a class="more" href="about.html">${H.more}</a>`);
     }
   })();
 

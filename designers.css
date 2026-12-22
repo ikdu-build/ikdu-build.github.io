@@ -1,0 +1,10 @@
+/* Designers page (tools/make_designers.py, 2026-12-22). Loaded after about.css + site.css + transformation.css */
+.cr-intro.d-intro { padding-bottom:48px; }
+.d-credit { text-align:center; margin-top:18px; opacity:.85; }
+.d-gets { display:grid; grid-template-columns:repeat(4, 1fr); gap:32px; }
+.d-gets div { border-top:1px solid var(--camel); padding-top:18px; }
+.d-gets h3 { font-size:26px; line-height:1.15; margin-bottom:8px; }
+.d-gets p { opacity:.85; line-height:1.5; }
+@media (max-width:1000px) { .d-gets { grid-template-columns:1fr 1fr; } }
+@media (max-width:760px) { .d-gets { grid-template-columns:1fr; gap:22px; } }
+.d-intro p, .d-credit { text-wrap:balance; }   /* no single word alone on the last line */
