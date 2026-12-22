@@ -218,3 +218,6 @@
   .pc-cta em { font-style:normal; color:var(--cream); font-size:12px; letter-spacing:.2em; text-transform:uppercase; border-bottom:1px solid rgba(234,230,223,.6); align-self:center; padding-bottom:3px; }
   [dir="rtl"] .pc-cta em { letter-spacing:0; font-size:15px; }
   .pcta:hover .pc-cta { filter:brightness(1.08); }
+  /* when the projects fill their rows exactly, the card becomes a band across the grid instead of sitting alone (2026-12-22) */
+  @media (min-width:761px) { .pcta.row3 { grid-column:1 / -1; } .pcta.row3 .pc-cta { aspect-ratio:auto; height:220px; } }
+  @media (max-width:760px) { .pcta.row2 { grid-column:1 / -1; } .pcta.row2 .pc-cta { aspect-ratio:auto; height:168px; } }

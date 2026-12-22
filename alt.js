@@ -134,7 +134,23 @@ window.IKDU_ALT = {
 
   "l-villa/DSC05037--1.jpg": "L-Villa dining room: timber shelving divider, dining table and garden doors",
 
-  "l-villa/DSC05057--1.jpg": "L-Villa garden terrace: stone steps, a palm and outdoor seating"
+  "l-villa/DSC05057--1.jpg": "L-Villa garden terrace: stone steps, a palm and outdoor seating",
+
+  "polysh/render-p04.jpg": "Polysh reception, with the curved chain wall, the POLYSH sign and the terracotta desk",
+
+  "polysh/render-p09.jpg": "Polysh nail bar, with long tables, arched niches and warm shelving",
+
+  "polysh/DSC02634.jpg": "Polysh nail bar: manicure tables, arched niches and lit shelves",
+
+  "s-roof/render-R3-9.jpg": "S-Roof pergola over the built-in seating",
+
+  "s-roof/render-1_3.jpg": "S-Roof pergola and outdoor kitchen along the timber screen, at dusk",
+
+  "s-roof/IMG_1011-soft.jpg": "S-Roof at dusk: the lit pergola and the outdoor kitchen along the timber screen",
+
+  "l-villa/render-k101-crop.jpg": "L-Villa living room, with a corner sofa, a garden window and a timber shelving divider",
+
+  "l-villa/render-k102-crop.jpg": "L-Villa living room looking back, with the shelving divider, the sofa and the doorway beyond"
 };
 // On Arabic pages (lang="ar") the Arabic text in alt-ar.js is used; English is never shown there.
 window.ikduAlt = (key, fallback) => (document.documentElement.lang === "ar" ? (window.IKDU_ALT_AR || {})[key] : window.IKDU_ALT[key]) || fallback || "";

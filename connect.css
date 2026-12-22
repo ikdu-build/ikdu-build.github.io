@@ -50,6 +50,8 @@
   .form .status[data-kind="error"] { color:var(--brown); }
   .channels .ch { display:flex; align-items:center; gap:14px; color:var(--ink); text-decoration:none; font-size:18px; padding:14px 0;
                   border-top:1px solid var(--camel); border-bottom:1px solid var(--camel); }
+  .channels .ch + .ch { border-top:0; }
+  .channels .wa-row { display:flex; flex-direction:column; gap:3px; } .channels .wa-row b { font-weight:400; font-size:14px; opacity:.75; }
   .channels .chip { display:inline-grid; place-items:center; width:48px; height:48px; border-radius:50%; background:var(--cream); color:var(--ink); flex:none; }
   .channels .chip svg { width:22px; height:22px; }
   .channels .social { display:flex; gap:12px; margin:22px 0 18px; }

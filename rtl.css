@@ -34,7 +34,7 @@ html[lang="ar"] .label, html[lang="ar"] nav { font-size: 14px; }
 @media (max-width: 760px) {
   [dir="rtl"] .caption { right: 16px; left: 88px; }
   [dir="rtl"] .wa-float { left: 16px; padding: 14px; }
-  [dir="rtl"] .cover .title { right: 16px; }
+  [dir="rtl"] .cover .title { right: 16px; left: 88px; }
 }
 
 /* About story: Amr's full Arabic line as the lead */

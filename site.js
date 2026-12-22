@@ -3,7 +3,17 @@
 (() => {
   // WhatsApp number in international format without + or spaces, e.g. "201001234567".
   const WHATSAPP = "201000955992";  // IKDU business number (switched 2026-11-06 from Amr's personal number); change here + hard-coded copy in 404.html
-  const waLink = WHATSAPP ? `https://wa.me/${WHATSAPP}` : "#whatsapp";
+  // The chat opens with a short message already typed, naming the page the visitor came from (Amr, 2026-12-22). They can change it before sending.
+  const waPage = (location.pathname.split("/").pop() || "hero.html").replace(/\.html$/, "");
+  const waProject = { "l-villa": "L-Villa", "l-villa-2": "L-Villa II", "m-villa": "M-Villa", "polysh": "Polysh", "s-roof": "S-Roof", "sane": "Sane" }[waPage];
+  const waText = document.documentElement.lang === "ar"
+    ? (waProject ? `مرحبًا إكدو، شاهدت مشروع ${waProject} على موقعكم وأود الاستفسار عن مشروع.`
+      : waPage === "furniture" ? "مرحبًا إكدو، شاهدت صفحة الأثاث على موقعكم وأود الاستفسار عن قطعة على المقاس."
+      : "مرحبًا إكدو، زرت موقعكم وأود الاستفسار عن مشروع.")
+    : (waProject ? `Hello IKDU, I saw ${waProject} on your website and I'd like to ask about a project.`
+      : waPage === "furniture" ? "Hello IKDU, I saw the furniture on your website and I'd like to ask about a made-to-measure piece."
+      : "Hello IKDU, I visited your website and I'd like to ask about a project.");
+  const waLink = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(waText).replace(/'/g, "%27")}` : "#whatsapp";
   const WA_ICON = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>`;
   window.IKDU_WA = waLink;
 
@@ -95,6 +105,11 @@
   // Floating button
   document.body.insertAdjacentHTML("beforeend",
     `<a class="wa-float" href="${waLink}" aria-label="${T.waFloatLabel}">${WA_ICON}<span>${T.waFloat}</span></a>`);
+  // Home page on phones: at the very top the button sits on the photo, so it doesn't cover the tagline under it (Amr, 2026-12-22)
+  if (file === "hero.html") {
+    const wa = document.querySelector(".wa-float"), lift = () => wa.classList.toggle("lift", scrollY < 40);
+    lift(); addEventListener("scroll", lift, { passive: true });
+  }
 
   // Phone menu ("is-open", not "open": the About page already uses .open for its opening photo)
   const header = document.querySelector("header");
@@ -157,6 +172,23 @@
     });
   };
   wrapArrows(document.body);
+  // Visit counter without cookies: Umami (free plan). Amr, 2026-12-22: he wants visitors, pages AND time on each page; GoatCounter can't measure time.
+  // Account: Umami Cloud, EU region (22 Dec 2026). The id is public, not a secret. Only runs on the live site, never in previews or builds.
+  const COUNTER = { src: "https://cloud.umami.is/script.js", id: "943e544f-4ff7-4456-9dcd-1f247e1a462f" };
+  if (COUNTER.id && location.hostname === "ikdu.build") {
+    const s = document.createElement("script"); s.defer = true; s.src = COUNTER.src; s.dataset.websiteId = COUNTER.id; document.head.appendChild(s);
+    // Time on this page: seconds it was on screen until the visitor left it or switched away, sent once. Shows under Events > Properties, one line per page.
+    const name = (waProject || { hero: "Home", index: "Home", about: "About", connect: "Contact", furniture: "Furniture", transformation: "Concept to Reality" }[waPage] || waPage) + (AR ? " (Arabic)" : "");
+    let from = document.visibilityState === "visible" ? performance.now() : null;
+    const leave = () => {
+      if (from === null || !window.umami) return;
+      const sec = (performance.now() - from) / 1000; from = null; removeEventListener("pagehide", leave); done = true;
+      window.umami.track("Time on page", { [name]: sec < 10 ? "1. under 10 s" : sec < 30 ? "2. 10 to 30 s" : sec < 60 ? "3. 30 to 60 s" : sec < 180 ? "4. 1 to 3 min" : "5. over 3 min" });
+    };
+    let done = false;
+    addEventListener("pagehide", leave);
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") leave(); else if (!done && from === null) from = performance.now(); });
+  }
   // hero.js / project.js / transformation.js add text later: wrap arrows in whatever they add
   new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => {
     if (n.nodeType === 1 && !n.classList.contains("arw")) wrapArrows(n);

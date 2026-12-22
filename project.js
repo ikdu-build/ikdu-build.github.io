@@ -104,7 +104,7 @@
     if (!photos.length) photos = all[key].map(x => x.f);
     photos = photos.filter(f => !beforeFiles.includes(f));  // before/building shots live in the comparison, not the gallery
 
-    document.title = `${P.name} | ${window.IKDU_AR ? "إكدو" : "IKDU"}`;
+    // the page title is written by tools/make_site.py (SEO titles, 2026-12-22), not here
     // Cover: project setting if given, else the first photo. Gallery skips the cover and every photo already in a comparison.
     const cover = P.cover || photos[0];
     const details = picks?.detail?.[key]?.length ? picks.detail[key] : (P.detail || []);
