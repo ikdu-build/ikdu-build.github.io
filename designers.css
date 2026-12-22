@@ -8,3 +8,5 @@
 @media (max-width:1000px) { .d-gets { grid-template-columns:1fr 1fr; } }
 @media (max-width:760px) { .d-gets { grid-template-columns:1fr; gap:22px; } }
 .d-intro p, .d-credit { text-wrap:balance; }   /* no single word alone on the last line */
+/* the 3D and the photo at the same size: the wider 3D loses its right side only (Amr, 2026-12-23) */
+.d-same img { aspect-ratio:3/2; object-fit:cover; object-position:left center; }
